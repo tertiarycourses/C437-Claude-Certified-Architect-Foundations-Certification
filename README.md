@@ -7,13 +7,13 @@ Prepare for Anthropic's CCAR-F exam task statement by task statement: answer eac
 | Course code | `C437` |
 | Programme | Non-WSQ |
 | Duration | 2 days / 15 hours (9:30am – 5:30pm daily) |
-| Courseware release | Trainer slides v4.3, Lesson Plan v3.3, Learner Guide v3.3 (27 Nov 2026) |
+| Courseware release | Trainer slides v4.4, Lesson Plan v3.4, Learner Guide v3.4 (7 Dec 2026) |
 | Official exam guide | [Anthropic's CCAR-F Exam Guide v1.0 (PDF, 39 pages)](exam-guide/Claude-Certified-Architect-Foundations-Exam-Guide-v1.0.pdf) |
 | Exam-question labs | [Run all 30 labs live in your browser](https://tertiarycourses.github.io/C437-Claude-Certified-Architect-Foundations-Certification/) |
 | Practice exam | [60 questions, scored by domain](https://exams.tertiaryinfotech.com/practice-exams/anthropic/anthropic-cca-foundations) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/claude-certified-architect-foundations-ccar-f-exam-prep.html) |
 
-![Cover slide of the C437 trainer slides v4.3](screenshot.png)
+![Cover slide of the C437 trainer slides v4.4](screenshot.png)
 
 ## About the course
 
@@ -39,7 +39,7 @@ The exam tests judgement more than recall. Most questions describe a system that
 
 ## How the course prepares you
 
-1. **Day 1: all 30 task statements, as exam questions.** The course opens with Anthropic's [AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook), before the scenarios and domains: six stages run as a loop, and every stage uses something you build in this course. Then each lab on the [lab site](https://tertiarycourses.github.io/C437-Claude-Certified-Architect-Foundations-Certification/) opens with a four-option question in the exam's style. You commit to an answer, then press **Simulate it live** and watch the scenario run on `claude-haiku-5-5`: the trap first, then the fix, with the code, the API requests and the outcome side by side. Nothing to install.
+1. **Day 1: all 30 task statements, as exam questions.** The course opens with Anthropic's [AI-native SDLC playbook](https://claude.com/resources/articles/the-ai-native-sdlc-playbook), before the scenarios and domains: six stages run as a loop, and every stage uses something you build in this course. Then each lab on the [lab site](https://tertiarycourses.github.io/C437-Claude-Certified-Architect-Foundations-Certification/) opens with a four-option question in the exam's style. You commit to an answer, then press **Simulate it live** and watch the scenario run on `claude-haiku-5-5`: the trap first, then the fix, with the code, the API requests and the outcome side by side. Nothing to install. Each topic ends with a five-question quiz on the LMS: scan the QR code on the slide and sign in with the email you registered with.
 2. **Day 2: build what the questions describe.** In Labs 31 to 35 you paste copy-ready prompts into your AI coding tool and build a customer resolution agent (Scenario 1) and a general multi-agent research team (a coordinator and four subagents that research any topic you choose on the live web and in your own documents; its test replays the exam scenario's narrow plan against the coordinator's rule 1), so the loop, the MCP server and the hooks are things you have run, not terms you have memorised.
 3. **Practice exam, then the exam itself.** The course ends with the [practice exam](https://exams.tertiaryinfotech.com/practice-exams/anthropic/anthropic-cca-foundations): 60 questions in Practice mode, then a review of your score by domain. After it come the exam's format and fee, what it won't ask, the rules for retakes, and how to register. Sit the practice exam again under timed conditions before the real exam.
 
@@ -196,9 +196,9 @@ Optional builds in curl, the Python SDK and Claude Code, for task statements you
 ## In this repository
 
 - [Anthropic's CCAR-F Exam Guide v1.0, PDF](exam-guide/Claude-Certified-Architect-Foundations-Exam-Guide-v1.0.pdf)
-- [Trainer slides, PowerPoint](courseware/C437-Claude-Certified-Architect-Foundations-CCAR-F-Trainer-Slides-v4.3.pptx) and [PDF](courseware/C437-Claude-Certified-Architect-Foundations-CCAR-F-Trainer-Slides-v4.3.pdf)
-- [Lesson Plan, Word](courseware/LP-Claude-Certified-Architect-Foundations-CCAR-F-v3.3.docx) and [PDF](courseware/LP-Claude-Certified-Architect-Foundations-CCAR-F-v3.3.pdf)
-- [Learner Guide, Word](courseware/LG-Claude-Certified-Architect-Foundations-CCAR-F-v3.3.docx), [PDF](courseware/LG-Claude-Certified-Architect-Foundations-CCAR-F-v3.3.pdf) and [Markdown](courseware/LG-Claude-Certified-Architect-Foundations-CCAR-F-v3.3.md)
+- [Trainer slides, PowerPoint](courseware/C437-Claude-Certified-Architect-Foundations-CCAR-F-Trainer-Slides-v4.4.pptx) and [PDF](courseware/C437-Claude-Certified-Architect-Foundations-CCAR-F-Trainer-Slides-v4.4.pdf)
+- [Lesson Plan, Word](courseware/LP-Claude-Certified-Architect-Foundations-CCAR-F-v3.4.docx) and [PDF](courseware/LP-Claude-Certified-Architect-Foundations-CCAR-F-v3.4.pdf)
+- [Learner Guide, Word](courseware/LG-Claude-Certified-Architect-Foundations-CCAR-F-v3.4.docx), [PDF](courseware/LG-Claude-Certified-Architect-Foundations-CCAR-F-v3.4.pdf) and [Markdown](courseware/LG-Claude-Certified-Architect-Foundations-CCAR-F-v3.4.md)
 - [The labs folder](labs/): 46 lab folders (30 Day 1, 5 Day 2, 11 optional code builds) and the six Python simulators
 - [`docs/`](docs/): the source of the [lab site](https://tertiarycourses.github.io/C437-Claude-Certified-Architect-Foundations-Certification/) (GitHub Pages)
 
