@@ -156,7 +156,7 @@ Every lab has its own folder with a step-by-step `README.md` and `README.pdf`.
 
 ### Day 2 · Bonus Topic A: build a customer resolution agent with MCP and hooks
 
-You paste prompts, read the code your AI coding tool writes, and run it. Each lab has a prompt page with a Copy button on every prompt and every terminal command, a `solution/` folder and a real run in `sample-output.txt`.
+You paste prompts, read the code your AI coding tool writes, and run it. Each lab has a prompt page with a Copy button on every prompt and every terminal command, a real run in `sample-output.txt`. Your trainer holds a reference solution for each one.
 
 | Lab | Task statements | What you build |
 |---|---|---|

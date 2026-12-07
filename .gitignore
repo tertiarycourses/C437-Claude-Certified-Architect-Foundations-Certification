@@ -37,3 +37,6 @@
 
 # Source material the course was derived from, at any depth
 **/reference/
+
+# Lab solutions are trainer-only (owner rule, 30 Nov 2026)
+labs/*/solution/
